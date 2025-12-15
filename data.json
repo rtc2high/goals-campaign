@@ -1,0 +1,9 @@
+[
+{ "player": "Erling Haaland", "club": "Manchester City", "goals": 38, "award": "Golden Boot" },
+{ "player": "Kylian Mbappé", "club": "PSG", "goals": 35, "award": "Player of the Season" },
+{ "player": "Harry Kane", "club": "Bayern Munich", "goals": 30, "award": "Top Scorer – Club" },
+{ "player": "Mohamed Salah", "club": "Liverpool", "goals": 27, "award": "Fan Favorite" },
+{ "player": "Victor Osimhen", "club": "Napoli", "goals": 25, "award": "Best Striker" },
+{ "player": "Jude Bellingham", "club": "Real Madrid", "goals": 19, "award": "Midfielder of the Year" },
+{ "player": "Bukayo Saka", "club": "Arsenal", "goals": 18, "award": "Young Player Award" }
+]
